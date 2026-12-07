@@ -1,0 +1,118 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: white;
+  box-shadow: 0 2px 12px #0001;
+}
+
+.top {
+  background: var(--dark);
+  color: white;
+  font-size: 12px;
+  padding: 6px 0;
+}
+
+.top a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 76px;
+  position: relative;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.brand small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.mark {
+  background: var(--red);
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  font-size: 23px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.links a.active,
+.links a:hover {
+  color: var(--red);
+}
+
+/* Dropdown */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  width: 260px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px #0002;
+  padding: 15px;
+  max-height: 65vh;
+  overflow: auto;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 4px;
+}
+
+.dropdown-menu .sub {
+  padding-left: 15px;
+  font-size: 12px;
+}
+
+/* Enquiry Basket */
+
+.basket {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.basket span {
+  color: var(--red);
+  font-weight: bold;
+}
+
+.mobile {
+  display: none;
+}

@@ -1,0 +1,83 @@
+/* Inputs */
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  border: 1px solid #cfd2d8;
+  border-radius: 6px;
+  background: white;
+  padding: 10px 12px;
+  color: var(--dark);
+  max-width: 100%;
+}
+
+/* Enquiry Form */
+
+.form {
+  padding: 26px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.form-grid .wide {
+  grid-column: 1 / -1;
+}
+
+.form-grid textarea {
+  resize: vertical;
+}
+
+.notice {
+  background: var(--light);
+  padding: 15px;
+  margin-top: 16px;
+  border-radius: 8px;
+}
+
+/* Contact Page */
+
+.contact {
+  align-items: start;
+}
+
+/* Enquiry Basket */
+
+.basket-layout {
+  grid-template-columns:
+    minmax(0, 1fr) 280px;
+}
+
+.basket-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  margin-bottom: 12px;
+}
+
+.basket-row > div {
+  flex: 1;
+}
+
+.basket-row label {
+  font-size: 12px;
+  display: grid;
+  gap: 4px;
+}
+
+.basket-row input {
+  width: 85px;
+}

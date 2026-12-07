@@ -1,0 +1,121 @@
+/* Product Grid */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card h3 {
+  margin-top: 8px;
+}
+
+.product-card .actions {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.product-card .actions .btn {
+  flex: 1;
+  padding: 9px;
+  font-size: 12px;
+}
+
+/* Product Images */
+
+.product-image {
+  height: 210px;
+  display: grid;
+  place-items: center;
+  background: #f0f1f4;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: white;
+}
+
+.placeholder {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: #818895;
+}
+
+/* Product Comparison */
+
+.compare-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Product Catalogue */
+
+.catalogue {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  gap: 25px;
+}
+
+.filters {
+  padding: 20px;
+  align-self: start;
+}
+
+.filters label {
+  display: grid;
+  gap: 5px;
+  margin: 16px 0;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Search & Sorting */
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Product Details */
+
+.details .product-image {
+  height: 390px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.details {
+  align-items: start;
+}
+
+.details h1 {
+  margin-top: 10px;
+}
+
+.details .actions {
+  max-width: 420px;
+}
