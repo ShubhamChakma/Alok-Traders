@@ -18,19 +18,39 @@ const icons = {
   components: Cpu,
 };
 
+const fallbackImages = {
+  lighting: "/images/products/lighting.jpg",
+  fans: "/images/products/fan.jpg",
+  appliances: "/images/products/appliances.jpg",
+  components: "/images/products/placeholder.png",
+};
+
 export function ProductImage({ product }) {
+  const [src, setSrc] = useState(
+    product.image || fallbackImages[product.category] || "/images/products/placeholder.png"
+  );
   const [failed, setFailed] = useState(false);
 
   const Icon = icons[product.category] || Plug;
+
+  function handleError() {
+    const categoryFallback =
+      fallbackImages[product.category] || "/images/products/placeholder.png";
+    if (src !== categoryFallback) {
+      setSrc(categoryFallback);
+    } else {
+      setFailed(true);
+    }
+  }
 
   return (
     <div className="product-image">
       {!failed ? (
         <img
-          src={product.image}
+          src={src}
           alt={product.name}
           loading="lazy"
-          onError={() => setFailed(true)}
+          onError={handleError}
         />
       ) : (
         <div className="placeholder">
