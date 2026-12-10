@@ -6,6 +6,7 @@ import { categories } from "../../data/products";
 import { company } from "../../data/company";
 import { useEnquiry } from "../../context/EnquiryContext";
 import { useCompare } from "../../context/CompareContext";
+import { useAuth } from "../../context/AuthContext";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -13,6 +14,7 @@ export default function Navbar() {
 
   const { totalItems } = useEnquiry();
   const { selected } = useCompare();
+  const { isCustomerAuthenticated } = useAuth();
 
   function close() {
     setOpen(false);
@@ -120,6 +122,25 @@ export default function Navbar() {
         >
           Get a Quote
         </Link>
+
+        {isCustomerAuthenticated ? (
+          <Link
+            className="btn outline desktop"
+            to="/account"
+            onClick={close}
+          >
+            Account
+          </Link>
+        ) : (
+          <div className="nav-auth desktop" style={{ display: "flex", gap: "0.5rem" }}>
+            <Link className="btn outline" to="/login" onClick={close}>
+              Sign In
+            </Link>
+            <Link className="btn outline" to="/register" onClick={close}>
+              Sign Up
+            </Link>
+          </div>
+        )}
 
         <button
           className="mobile plain"
