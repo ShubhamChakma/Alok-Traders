@@ -146,6 +146,12 @@ export default function CustomerLogin() {
               Register your business
             </Link>
           </p>
+          <p className="auth-footer-text" style={{ marginTop: "0.5rem" }}>
+            Store Owner / Admin?{" "}
+            <Link to="/admin/login" className="auth-link">
+              Owner Portal Login
+            </Link>
+          </p>
         </div>
       </div>
     </section>

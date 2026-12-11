@@ -16,7 +16,7 @@ import { products } from "../data/products";
 
 export default function CustomerAccount({ defaultTab = "overview" }) {
   const { customer, customerLogout, isCustomerAuthenticated } = useAuth();
-  const { items: basketItems, totalItems } = useEnquiry();
+  const { basket = [], totalItems } = useEnquiry();
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState(defaultTab);
   const [savedIds, setSavedIds] = useState(() =>
@@ -125,7 +125,7 @@ export default function CustomerAccount({ defaultTab = "overview" }) {
               <div className="panel-head">
                 <h2>Recent Enquiries &amp; Quotation Status</h2>
                 <Link to="/enquiry-basket" className="auth-link">
-                  View Basket ({basketItems.length})
+                  View Basket ({basket.length})
                 </Link>
               </div>
               <div className="table-responsive">
